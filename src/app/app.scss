@@ -1,0 +1,175 @@
+body {
+  margin: 0px auto;
+  background-color: #F0F0F6;
+}
+
+.my-information {
+  margin: 0px auto;
+  display: flex;
+  width: 100%;
+  height: 100%;
+
+  .information-left {
+    height: 1315px;
+    width: 305px;
+    background-color: #ffffff;
+
+    // margin-left: 0px;
+    button {
+      width: 220px;
+      height: 40px;
+      background-color: yellow;
+    }
+  }
+
+  ////////////////////////
+  .information-center {
+    margin: 0px 0px 0px auto;
+    width: 1200px;
+
+    .information-center-top {
+      width: 100%;
+      height: 467px;
+      background-color: #ffffff;
+      display: flex;
+
+      .information-title {
+        width: 60%;
+      }
+
+      .information-img {
+        width: 40%;
+      }
+    }
+
+    .information-center-bottom {
+
+      .information-box-icon {
+        width: 970px;
+        height: 300px;
+        display: flex;
+        margin: 10px 0px 10px 0px;
+
+        .information-box-icon-ls {
+          height: 300px;
+          width: 300px;
+          margin: 10px 10px 10px 10px;
+
+          img {
+            width: 100%;
+            height: 20%;
+          }
+        }
+      }
+    }
+  }
+
+  .information-right {
+    height: 1315px;
+    width: 108px;
+    background-color: #ffffff;
+    margin: 0px 0px 0px auto;
+    margin-right: 0px;
+  }
+}
+
+// ---------------------------------
+
+.information-price {
+  width: 970px;
+  height: 793px;
+  margin: 0px auto;
+
+  .information-box {
+    display: flex;
+  }
+}
+
+// ---------------------------------
+.information-recommendations {
+  width: 970px;
+  height: 566px;
+  margin: 0px auto;
+
+  .information-box {
+    display: flex;
+
+    .information-box-icon {
+      width: 300px;
+      height: 300px
+    }
+  }
+}
+
+// ---------------------------------
+.information-education {
+  width: 970px;
+  height: 566px;
+  margin: 0px auto;
+}
+
+// ---------------------------------
+.information-portfolio {
+  width: 970px;
+  height: 1195px;
+  margin: 0px auto;
+  background-color: white;
+
+  .information-box-icon {
+    width: 970px;
+    height: 300px;
+    display: flex;
+    margin: 10px 0px 10px 0px;
+
+    .information-box-icon-ls {
+      height: 300px;
+      width: 300px;
+      margin: 10px 10px 10px 10px;
+
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+}
+
+// ---------------------------------
+.information-blog {
+  width: 665px;
+  height: 970px;
+  margin: 0px auto;
+}
+
+// ---------------------------------
+.information-info-and-contact {
+  width: 970px;
+  height: 756px;
+  margin: 0px auto;
+  display: flex;
+
+  .information-box-icon {
+    width: 50%;
+  }
+}
+
+
+
+
+// ---------------------------------
+.map {
+  height: 300px;
+  width: 970px;
+  margin: 0px auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.icon-company {
+  width: 566px;
+  height: 970px;
+  margin: 0px auto;
+}
